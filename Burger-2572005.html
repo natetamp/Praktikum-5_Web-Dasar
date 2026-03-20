@@ -1,0 +1,141 @@
+<!--2572005 - Nathan Eduard Elbert Tampilang-->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>2572005 - Nathan</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        body {
+            background-color:beige;
+        }
+        .mainp {
+           max-width: 600px;
+           display: flex;
+           flex-direction: row;
+        }
+        .sidebar {
+            width: 200px;
+            height: 100vh;
+            background-color: #402d26;
+            margin: 0;
+            padding: 30px;
+            position: fixed;
+            top: 0;
+        }
+        .boxes {
+            width: 175px;
+            height: 10px;
+            padding: 15px;
+            margin-bottom: 10px;
+            color: white;
+            text-align: center;
+            padding-top: 5px;
+            background-color: #76b947;
+        }
+        .boxes:hover {
+            background-color: #f19c1f;
+        }
+        .right {
+            width: 600px;
+            height: 700px;
+            background-color: white;
+            margin: 25px 500px;
+            margin-bottom: 20px;
+            position: absolute;
+            border-radius: 15px;
+            box-shadow: 0 0 10px rgba (0,0,0,0.1);
+        }
+        .right h1 {
+            color: #d9534f;
+            padding: 40px 165px;
+        }
+        .right h2 {
+            color: #5bc0de;
+            padding: 0 30px;
+        }
+        .right p {
+            padding: 10px 32px;
+        }
+        .right ul {
+            padding: 20px 70px;
+        }
+        .right ol {
+            padding: 20px 70px;
+        }
+        .hide {
+            width: 500px;
+            height: 125px;
+            background-color: white;
+            margin-top:  75px;           
+            position: sticky;
+            bottom: 20px;
+            border-radius: 15px;
+            box-shadow: 0 0 10px rgba (0,0,0,0.1);
+            z-index: -5;
+            margin-left: 55px;
+        }
+        .hide h1 {
+            color: #d9534f;
+            padding: 15px;
+        }
+        .hide p {
+            padding: 5px 15px;
+        }
+        .hide:hover {
+            background-color: #f19c1f ;
+        }
+    </style>
+</head>
+<body>
+    <div class="mainp">
+        <div class="sidebar">
+            <div class="boxes">
+                2572005
+            </div>
+            <div class="boxes">
+                Nathan Tampilang
+            </div>
+            <div class="boxes">
+                Kelas A
+            </div>
+            <div class="boxes">
+                Web Dasar
+            </div>
+        </div>
+        <div class="right">
+            <h1>Hi, I'm Burger 🙌</h1>
+            <h2>What Am I?</h2>
+            <p>I am not a sandwich consisting of one or more cooked patties of ground meat, usually beef, placed inside a sliced bun.</p>
+            <h2>Ingredients</h2>
+            <ul>
+                <li>Burger Bun</li>
+                <li>Beef Patty</li>
+                <li>Lettuce</li>
+                <li>Tomato</li>
+                <li>Cheese</li>
+                <li>Condiments (Ketchup, Mayo, etc.)</li>
+            </ul>
+            <h2>How to Make a Burger</h2>
+            <ol>
+                <li>Grill the beef patty.</li>
+                <li>Toast the burger bun.</li>
+                <li>Add lettuce, tomato, and cheese.</li>
+                <li>Place the beef patty inside the bun.</li>
+                <li>Add condiments and serve!</li>
+            </ol>
+            <h2>Fun Facts</h2>
+            <p>The world's largest burger weighed over 2,500 pounds!</p>
+            <div class="hide">
+                <h1>Hide and Seek</h1>
+                <p>I'm hiding in the code, can you find me?</p>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

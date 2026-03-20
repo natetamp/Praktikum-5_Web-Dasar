@@ -1,0 +1,126 @@
+<!--2572005 - Nathan Eduard Elbert Tampilang-->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CreditCard - 2572005</title>
+    <style>
+        *{
+            padding: 0;
+            margin: 0;
+        }
+        .container {
+            position: relative;
+            padding: 15px;
+            border-radius: 15px;
+            width: 280px;
+            height: 150px;
+            background-color: #1e2762;
+        }
+        .lowercircle {
+            position: absolute;
+            width: 100px;
+            border-radius: 100%;
+            background-color: #ffffff1a;
+            padding: 50px 2px;
+            margin: 90px 1px;
+        }
+        .uppercircle {
+            position: absolute;
+            width: 175px;
+            border-radius: 50%;
+            background-color: #ffffff1a;
+            padding: 80px 4px;
+            margin: -50px 160px;
+        }
+        .bankname {
+            position: absolute;
+            padding: 3px 7px;
+            font-weight: bold;
+            color: white;
+            letter-spacing: 3px;
+            text-align: left;
+            font-size: small;
+        }
+        .chip {
+            position: absolute;
+            padding: 3px;
+            width: 35px;
+            height: 25px;
+            background-color: #f5d061; 
+            right: 20px;
+            border-radius: 5px;
+        }
+        .cardnumber {
+            color: whitesmoke;
+            letter-spacing: 6px;
+            font-family: 'Courrier New';
+            position: absolute;
+            font-size: medium;
+            padding: 65px 7px;
+        }
+        .cardholder {
+            position: absolute;
+            display: flex;
+            flex-direction: column;
+            font-variant: small-caps;
+            padding: 125px 3px;
+            font-weight: lighter;
+            color: whitesmoke;
+            font-size: 10px;
+            letter-spacing: 1px;
+            font-weight: 100;
+        }
+        .namecho {
+            position: absolute;
+            display: flex;
+            flex-direction: column;
+            font-size: small;
+            color: white;
+            padding: 137px 3px;
+        }
+        .expire {
+            position: absolute;
+            display: flex;
+            flex-direction: column;
+            font-variant: small-caps;
+            font-size: 10px;
+            padding: 125px 180px;
+            color: whitesmoke;
+            letter-spacing: 1px;
+        }
+        .dateexp {
+            position: absolute;
+            display: flex;
+            flex-direction: column;
+            font-size: small;
+            color: white;
+            padding: 137px 180px;
+        }
+        .visa {
+            position: absolute;
+            font-size: medium;
+            color: white;
+            font-weight: bold;
+            padding: 130px 220px;
+            font-style: italic;
+            font-size: 20px;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="lowercircle"></div>
+        <div class="uppercircle"></div>
+        <div class="bankname">MYBANK</div>
+        <div class="chip"></div>
+        <div class="cardnumber">4521 &bull;&bull;&bull;&bull; &bull;&bull;&bull;&bull; 8834</div>
+        <div class="cardholder">card holder</div>
+        <div class="namecho">NATHAN TAMPILANG</div>
+        <div class="expire">expires</div>
+        <div class="dateexp">12/28</div>
+        <div class="visa">VISA</div>
+    </div>
+</body>
+</html>

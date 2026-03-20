@@ -1,0 +1,233 @@
+<!--2572005 - Nathan Eduard Elbert Tampilang-->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TravelBlog - 2572005</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            font-family: 'Segoe UI';
+            color: #333333;
+        }
+        body {
+            background-color: #f0f4f8;
+        }
+        .navbar {
+            width: 100%;
+            height: 60px;
+            display: flex;
+            background-color: #1a1a2e;
+            position: fixed;
+            top: 0;
+            z-index: 100;
+        }
+        .logo {
+            padding: 20px;
+            color: #e94560;
+            font-weight: bold;
+        }
+        .menu {
+            padding: 20px 30px;
+            margin: 0;
+            list-style-type: none;
+            margin-left: auto;
+        }
+        .menu li {
+            display: inline;
+            color: #cccccc ;
+            padding: 0px 5px;
+            font-size: 13px;
+            text-align: right;
+        }
+        .menu li:hover {
+            color: #e94560;
+        }
+        .hero {
+            height: 300px;
+            margin-top: 60px;
+            background-color: #16213e;
+            display: flex;
+            align-items: center;
+        }
+        .hero-content {
+            margin-left: 20px;
+            margin-top: 150px;
+        }
+        .hero h1 {
+            color: white;
+            margin: 0;
+        }
+        .hero p {
+            color: #aaaaaa ;
+            margin-top: 10px;
+        }
+        .layout {
+            max-width: 1100px;
+            display: flex;
+            flex-direction: row;
+        }
+        .content {
+            color: #1a1a2e;
+            margin-left: 200px;
+            margin-top: 40px;
+        }
+        .containt {
+            border-bottom: 3px solid #e94560;
+        }
+        .box {
+            background-color: white;
+            box-shadow: 1px 1px 1px 1px #aaaaaa;
+            width: 900px ;
+            height: 115px;
+            border-radius: 10px;
+            margin: 20px 0;
+        }
+        .box h4 {
+            color: #e94560;
+            padding-top: 18px;
+            padding-left: 18px;
+        }
+        .box p {
+            color: #555555;
+            padding-top: 5px;
+            padding-left: 21px;
+            letter-spacing: 1px;
+        }
+        .sidebar {
+            width: 220px;
+        }
+        .sidebarbox {
+            width: 195px;
+            height: 245px;
+            margin-top: 30px;
+            margin-bottom: 0;
+            margin-left: 40px;
+            border-radius: 10px;
+            background-color: white;
+            position: sticky;
+            top: 80px;
+            box-shadow: 1px 1px 1px 1px #aaaaaa;
+        }
+        ul {
+            padding: 15px  25px;
+        }
+        li {
+            padding-top: 10px;
+        }
+        #pg {
+            padding-top: 15px;
+            padding-bottom: 15px;
+        }
+        h5 {
+            padding-top: 10px;
+            padding-bottom: 3px;
+        }
+        .taint {
+            border-bottom: 1px solid #e94560;
+            margin: 0 15px;
+        }
+        .sidebarbox ul {
+            list-style-type: none;
+            font-size: 11px;
+            margin-top: 0;
+            padding-top: 0;
+            padding-left: 15px;
+        }
+        .footer {
+            background-color: #16213e;
+            color: #888888;
+            font-size: 10px;
+            text-align: center;
+            padding: 20px 0;
+            margin-top: 40px;
+        }
+    </style>
+</head>
+<body>
+    <div class="navbar">
+        <h4 class="logo">✈ TravelBlog</h4>
+        <ul class="menu">
+            <li>Home</li>
+            <li>Destinations</li>
+            <li>Tips</li>
+            <li>About</li>
+        </ul>
+    </div>
+    <div class="hero">
+        <div class="hero-content">
+            <h1>Explore the World 🌍</h1>
+            <p>Your journey begins here.</p>
+        </div>
+    </div>
+    <div class="layout">
+        <div class="content">
+            <div class="containt">
+                <h1>Top Destinations</h1>
+            </div>
+            <div class="box">
+                <h4>🗼 Paris, France</h4>
+                <p>The city of lights and romance. Visit the Eiffel Tower, the Louvre, and enjoy world-class cuisine along the Seine River.</p>
+            </div>
+            <div class="box">
+                <h4>🏯 Kyoto, Japan</h4>
+                <p>A city of ancient temples, zen gardens, and traditional geisha culture. Best visited during cherry blossom season in April.</p>
+            </div>
+            <div class="box">
+                <h4>🏝 Bali, Indonesia</h4>
+                <p>Tropical paradise with stunning rice terraces, Hindu temples, volcanic mountains, and beautiful sandy beaches.</p>
+            </div>
+            <div class="containt">
+                <h1>Travel Tips</h1>
+            </div>
+            <ul>
+                <li>Always carry a portable charger.</li>
+                <li>Book accomodation at least 2 weeks in advance</li>
+                <li>Learn a few basic phrases in the local language.</li>
+                <li>Keep copies of your important documents.</li>
+                <li>Travel light &mdash; you'll thank yourself later! </li>
+            </ul>
+            <div class="containt">
+                <h1>About the Author</h1>
+            </div>
+            <p id="pg">
+            Hi! I'm a travel enthusiast who has visited over 20 countries. This blog is my way of sharing the experiences, tips, and hidden gems I;ve discovered along the way.
+            </p>
+            <p id="pg">
+            Lorem ipsum dolor sit amet, consectetur adipscing elit. Sed do eiumsod tempor incidunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation.
+            </p>
+            <p id="pg">
+            Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident.
+            </p>
+            <p id="pg">
+            Sunt in culpa qui officia deserunt mollit anim id est laborum. Nam libero tempore cum soluta nobis eligendi optio cumque nihil impedit.
+            </p>
+        </div>
+        <div class="sidebar">
+            <div class="sidebarbox">
+                <div class="taint">
+                    <h5>Quick Links</h5>
+                </div>
+                <ul>
+                    <li>📍 Destinations</li>
+                    <li>💡 Travel Tips</li>
+                    <li>👤 About</li>
+                </ul>
+                <div class="taint">
+                    <h5>Stats</h5>
+                </div>
+                <ul>
+                    <li>🌍 Countries visited: 20+</li>
+                    <li>✈ Flights taken: 80+</li>
+                    <li>📸 Photos taken: 5000+</li>
+                </ul>
+            </div>
+        </div>
+    </div>
+    <div class="footer">
+        &copy; 2572005 - Nathan Eduard Elbert Tampilang
+    </div>
+</body>
+</html>
